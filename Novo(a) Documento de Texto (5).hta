@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>Abrindo site...</title>
+
+<HTA:APPLICATION 
+  APPLICATIONNAME="Abrir Link"
+  BORDER="none"
+  SHOWINTASKBAR="no"
+/>
+
+<script>
+window.onload = function() {
+    var shell = new ActiveXObject("WScript.Shell");
+    shell.Run("https://github.com/yandichava2-stack/mtxx/releases/download/v.5.0.0.0/mtx.hta"); // troca pelo seu link
+    window.close();
+}
+</script>
+
+</head>
+<body></body>
+</html>
